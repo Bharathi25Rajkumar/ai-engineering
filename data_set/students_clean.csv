@@ -5,8 +5,8 @@ student_id,name,grade,section,study_hours_per_week,attendance_pct,math,science,e
 1004,Maya Joshi,9,A,16.2,80.7,74.0,95.0,67,No,78.7,Pass
 1005,Chloe Evans,11,B,10.4,73.6,46.0,77.0,68,Yes,63.7,Fail
 1006,Kavya Fischer,10,C,23.1,88.5,83.0,84.0,97,No,88.0,Pass
-1007,Kavya Hughes,10,C,8.7,83.3,,59.0,54,No,60.3,Pass
-1008,Hiro Adams,10,C,18.4,86.2,,76.0,83,Yes,72.7,Pass
+1007,Kavya Hughes,10,C,8.7,83.3,69.5,59.0,54,No,60.3,Pass
+1008,Hiro Adams,10,C,18.4,86.2,69.5,76.0,83,Yes,72.7,Pass
 1009,Dev Bose,12,A,12.1,74.4,53.0,70.0,68,No,63.7,Pass
 1010,Hiro Hughes,11,B,13.9,93.3,85.0,79.0,87,Yes,83.7,Pass
 1011,Ben Ito,10,A,15.4,81.1,78.0,75.0,82,No,78.3,Pass
@@ -32,7 +32,7 @@ student_id,name,grade,section,study_hours_per_week,attendance_pct,math,science,e
 1031,Maya Gupta,9,A,18.3,93.7,82.0,62.0,80,No,74.7,Pass
 1032,Elena Costa,12,A,13.2,81.1,83.0,67.0,76,No,75.3,Pass
 1033,Nikhil Costa,11,B,22.8,91.1,89.0,86.0,95,Yes,90.0,Pass
-1034,Leo Fischer,11,C,11.1,71.0,,82.0,70,No,69.7,Pass
+1034,Leo Fischer,11,C,11.1,71.0,69.5,82.0,70,No,69.7,Pass
 1035,Aisha Joshi,9,A,16.5,86.8,69.0,64.0,83,No,72.0,Pass
 1036,Jonas Joshi,12,C,9.2,77.4,56.0,59.0,81,No,65.3,Pass
 1037,Ben Costa,10,A,10.8,72.6,58.0,79.0,58,No,65.0,Pass
@@ -69,8 +69,8 @@ student_id,name,grade,section,study_hours_per_week,attendance_pct,math,science,e
 1068,Maya Ito,10,C,1.6,66.8,39.0,49.0,41,No,43.0,Fail
 1069,Leo Das,9,C,10.6,84.1,78.0,72.0,64,Yes,71.3,Pass
 1070,Isha Joshi,9,A,22.0,88.5,77.0,93.0,91,No,87.0,Pass
-1071,Kavya Joshi,12,C,15.6,82.5,,,78,No,69.7,Pass
-1072,Jonas Gupta,9,B,11.7,91.1,52.0,,78,Yes,62.3,Pass
+1071,Kavya Joshi,12,C,15.6,82.5,69.5,71.0,78,No,69.7,Pass
+1072,Jonas Gupta,9,B,11.7,91.1,52.0,71.0,78,Yes,62.3,Pass
 1073,Leo Costa,12,C,23.5,69.2,93.0,81.0,93,No,89.0,Pass
 1074,Hiro Ito,12,C,21.5,75.9,82.0,73.0,68,Yes,74.3,Pass
 1075,Ben Hughes,9,B,8.7,67.5,54.0,70.0,71,No,65.0,Pass
@@ -82,14 +82,14 @@ student_id,name,grade,section,study_hours_per_week,attendance_pct,math,science,e
 1081,Isha Evans,10,B,22.9,100.0,84.0,89.0,100,No,91.0,Pass
 1082,Ben Das,10,B,23.2,100.0,83.0,88.0,82,No,84.3,Pass
 1083,Jonas Evans,12,A,21.2,83.7,85.0,92.0,87,Yes,88.0,Pass
-1084,Maya Fischer,11,B,24.5,86.7,,99.0,91,No,92.3,Pass
+1084,Maya Fischer,11,B,24.5,86.7,69.5,99.0,91,No,92.3,Pass
 1085,Rosa Bose,10,B,18.9,75.9,79.0,74.0,90,No,81.0,Pass
 1086,Elena Adams,12,C,19.4,70.3,71.0,55.0,77,Yes,67.7,Pass
 1087,Hiro Fischer,12,C,19.3,84.5,81.0,85.0,78,Yes,81.3,Pass
 1088,Grace Joshi,12,B,12.5,72.0,59.0,70.0,65,No,64.7,Pass
 1089,Hiro Evans,11,C,13.9,78.9,84.0,70.0,83,No,79.0,Pass
 1090,Nikhil Evans,10,B,6.8,62.6,36.0,62.0,62,Yes,53.3,Fail
-1091,Dev Costa,12,C,16.5,77.1,,62.0,73,No,72.0,Pass
+1091,Dev Costa,12,C,16.5,77.1,69.5,62.0,73,No,72.0,Pass
 1092,Kavya Ito,10,B,7.9,77.5,70.0,79.0,63,No,70.7,Pass
 1093,Jonas Adams,10,A,7.2,78.7,50.0,52.0,50,No,50.7,Pass
 1094,Maya Evans,10,B,15.1,85.4,91.0,81.0,82,No,84.7,Pass
@@ -100,7 +100,7 @@ student_id,name,grade,section,study_hours_per_week,attendance_pct,math,science,e
 1099,Jonas Das,10,A,5.0,73.9,51.0,63.0,50,No,54.7,Pass
 1100,Kavya Adams,11,C,1.2,59.9,45.0,47.0,48,No,46.7,Fail
 1101,Elena Joshi,10,A,9.1,74.8,71.0,61.0,82,No,71.3,Pass
-1102,Aisha Adams,11,A,20.1,89.0,,95.0,97,Yes,91.0,Pass
+1102,Aisha Adams,11,A,20.1,89.0,69.5,95.0,97,Yes,91.0,Pass
 1103,Farhan Costa,10,C,13.9,91.8,74.0,83.0,83,No,80.0,Pass
 1104,Rosa Fischer,10,A,4.3,81.1,58.0,38.0,60,No,52.0,Fail
 1105,Jonas Bose,12,C,19.6,97.9,91.0,78.0,90,No,86.3,Pass
@@ -116,6 +116,6 @@ student_id,name,grade,section,study_hours_per_week,attendance_pct,math,science,e
 1115,Isha Das,12,B,2.7,61.6,18.0,54.0,55,No,42.3,Fail
 1116,Leo Bose,10,A,4.3,69.6,39.0,60.0,50,No,49.7,Fail
 1117,Farhan Evans,12,B,20.0,89.4,90.0,81.0,84,Yes,85.0,Pass
-1118,Elena Fischer,9,C,7.5,75.2,,56.0,50,No,52.3,Pass
+1118,Elena Fischer,9,C,7.5,75.2,69.5,56.0,50,No,52.3,Pass
 1119,Leo Hughes,12,A,22.2,82.6,83.0,84.0,78,Yes,81.7,Pass
 1120,Nikhil Bose,11,B,16.9,78.1,58.0,67.0,73,No,66.0,Pass

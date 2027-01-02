@@ -48,7 +48,7 @@ print(df.to_string())
 df.to_csv('D:/Coding/AI-Engineering/data_set/students_clean.csv')
 
 
-###############################################################################################################################
+#----------------------------------------------------Order Data Clean up----------------------------------------------------
 
 
 #orders data clean up
@@ -103,7 +103,7 @@ print(bad)
 order_data.loc[bad, 'quantity'] = real_quantity[bad]
 
 
-#-----To Fill blanks in discount-----
+#-----To Fill the blanks in discount-----
 #calculating the full price of an order -> no of items * unit price
 full_price = order_data['unit_price'] * order_data['quantity']
 
@@ -118,3 +118,52 @@ print(order_data.isna().sum())
 order_data = order_data.sort_values('order_id')
 order_data.to_csv('D:/Coding/AI-Engineering/data_set/orders_clean.csv', index=False)
 
+
+#-----------------------------------------------------Weather Data Clean up-----------------------------------------------------
+
+
+wd = pd.read_csv('D:/Coding/AI-Engineering/data_set/weather_messy.csv')
+
+print(wd.columns.tolist())
+print(len(wd))
+
+#Updating the date format
+wd['date'] = pd.to_datetime(wd['date'], format='mixed')
+print(wd['date'])
+
+
+#removing duplicate readings
+wd = wd.drop_duplicates(subset=['reading_id'])
+print(len(wd))
+
+#removing leading and trailing spaces and standardizing the case
+for col in ['city', 'condition']:
+    wd[col] = wd[col].str.strip().str.title()
+
+
+#making the impossible values as blank
+wd['max_temp_c'] = wd['max_temp_c'].where(wd['max_temp_c'].between(-50, 60))
+wd['humidity_pct'] = wd['humidity_pct'].where(wd['humidity_pct'].between(0, 100))
+
+#filling the blank temp and humidity with the median of same city
+for col in ['max_temp_c', 'humidity_pct']:
+    city_median = wd.groupby('city')[col].transform('median')
+    wd[col] = wd[col].fillna(city_median.round(1))
+
+
+#filling the blank rainfall with median of the same city and condition
+rain_median = wd.groupby(['city', 'condition'])['rainfall_mm'].transform('median')
+wd['rainfall_mm'] = wd['rainfall_mm'].fillna(rain_median.round(1))
+
+print(wd.isna().sum())
+wd = wd.sort_values('reading_id')
+wd.to_csv('D:/Coding/AI-Engineering/data_set/weather_clean.csv', index=False)
+
+#quick checks
+print(wd.isna().sum())                               # all 0
+print(wd['reading_id'].duplicated().sum())           # 0
+print(wd['city'].unique().tolist())                  # 3 cities
+print(wd['condition'].unique().tolist())             # 3 conditions
+print(wd['max_temp_c'].min(), wd['max_temp_c'].max())
+print(wd['humidity_pct'].max())                      # 100 or less
+print((wd['max_temp_c'] < wd['min_temp_c']).sum())   # 0
